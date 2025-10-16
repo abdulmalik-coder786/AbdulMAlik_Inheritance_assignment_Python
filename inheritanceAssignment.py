@@ -11,7 +11,7 @@
 #Q1:
 class Vehicle:
     def __init__(self,brand):
-        slef.brand = brand
+        self.brand = brand
 
 class Motorcycle(Vehicle):
     def __init__(self,brand,has_sidecar):
@@ -59,4 +59,5 @@ class Walker:
     def walk(self):
         print("Walks")
 class Amphibian(Swimmer,Walker):
+
     pass        
